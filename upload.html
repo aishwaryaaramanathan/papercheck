@@ -1,0 +1,130 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PaperCheck — Upload & Evaluate</title>
+  <link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="container header">
+    <div class="brand">
+      <div class="logo-box">P</div>
+      <h1>PAPERCHECK</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html">HOME</a>
+      <a href="upload.html">UPLOAD</a>
+      <a href="auth.html">LOGIN</a>
+      <a class="cta" href="upload.html">Start Evaluation</a>
+    </nav>
+  </div>
+
+  <main class="container page">
+    <h3 style="margin:8px 0 16px;color:#eaf2ff">Upload and Evaluate</h3>
+
+    <div class="upload-grid">
+      <!-- left: uploads -->
+      <div class="card">
+        <div class="uploader">
+          <label class="upload-box">
+            <input type="file" id="qFile" accept="image/*,.pdf">
+            <strong>Upload files</strong>
+            <div class="upload-meta">Select and upload original question paper</div>
+            <div class="upload-meta">Choose a file or drag & drop</div>
+          </label>
+
+          <label class="upload-box">
+            <input type="file" id="sFile" accept="image/*,.pdf">
+            <strong>Upload files</strong>
+            <div class="upload-meta">Select and upload scanned answer key</div>
+            <div class="upload-meta">Choose a file or drag & drop</div>
+          </label>
+
+          <label class="upload-box">
+            <input type="file" id="rFile" accept="image/*,.pdf">
+            <strong>Upload files</strong>
+            <div class="upload-meta">Select and upload reference scripts</div>
+            <div class="upload-meta">Choose a file or drag & drop</div>
+          </label>
+
+          <button id="startBtn" class="start-eval">Start Evaluation</button>
+          <div id="upStatus" class="small-muted" style="margin-top:8px"></div>
+        </div>
+      </div>
+
+      <!-- right: results -->
+      <div class="card" id="resultsCard" style="display:none">
+        <div class="results">
+          <div>
+            <div class="section-title">Aligned Answer Sheet</div>
+            <div class="preview"><img id="alignedImg" src="homepic.png" alt="aligned preview"></div>
+          </div>
+
+          <div>
+            <div class="section-title">Transformation parameters applied</div>
+            <div class="transform-grid" style="margin-top:8px">
+              <div class="param-card">
+                <div class="param-row"><div>Rotation</div><div id="rot">—</div></div>
+                <div class="param-row"><div>ScaleX</div><div id="sx">—</div></div>
+                <div class="param-row"><div>ScaleY</div><div id="sy">—</div></div>
+                <div class="param-row"><div>TranslateX</div><div id="tx">—</div></div>
+                <div class="param-row"><div>TranslateY</div><div id="ty">—</div></div>
+              </div>
+
+              <div class="param-card">
+                <div class="param-row"><div>Confidence score</div><div id="confVal">—</div></div>
+                <div class="conf-bar"><div id="confFill" class="conf-fill" style="width:0%"></div></div>
+                <div style="margin-top:12px" class="small-muted">Alignment quality & model confidence</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="section-title">Auto evaluated results</div>
+            <table class="table" id="resTable">
+              <thead>
+                <tr><th>Qno</th><th>Detected</th><th>Marks</th><th>Status</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+
+            <div class="total" style="margin-top:12px">
+              <div><strong>Total Score</strong><div id="totalScore" style="font-size:18px;margin-top:6px"></div></div>
+              <div><button id="download" class="btn btn-primary">Download Report</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- info below -->
+    <div style="margin-top:28px">
+      <div class="faq-grid">
+        <div class="faq-card">
+          <strong>FAQ</strong>
+          <ul>
+            <li><strong>Can teachers evaluate multiple worksheets?</strong> Yes — upload multiple files in the application.</li>
+            <li><strong>What does this website do?</strong> It aligns scanned sheets to the question paper, infers answers, and grades automatically.</li>
+            <li><strong>Who can use this?</strong> Teachers, students, and institutions.</li>
+          </ul>
+        </div>
+
+        <div class="contact-card">
+          <strong>Contact</strong>
+          <p>Email: support@papercheck.ai</p>
+          <p>Phone: +91 98765 43210</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <div class="footer">
+    © <span id="yr"></span> PaperCheck — AI evaluation demo.
+  </div>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('yr').innerText=new Date().getFullYear();</script>
+</body>
+</html>

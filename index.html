@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PaperCheck — Home</title>
+  <link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="container header">
+    <div class="brand">
+      <div class="logo-box">P</div>
+      <h1>PAPERCHECK</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html">HOME</a>
+      <a href="upload.html">UPLOAD</a>
+      <a href="auth.html">LOGIN</a>
+      <a class="cta" href="upload.html">Try PaperCheck</a>
+    </nav>
+  </div>
+
+  <section class="hero container">
+    <div class="hero-grid">
+      <div>
+        <h2 class="title"><span class="pill">Grading</span> Made Effortless</h2>
+        <p class="subtitle">Precision grading, with accurate, fair, and reliable scoring for every answer. Upload scanned answer sheets and let our AI align, evaluate, and return results with per-question marks — instantly.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="upload.html">Get Started</a>
+          <a class="btn btn-ghost" href="#how">How it works</a>
+        </div>
+
+        <div style="margin-top:28px;">
+          <div class="section-title">Why PaperCheck</div>
+          <div style="display:flex;gap:14px;margin-top:12px">
+            <div style="background:rgba(255,255,255,0.03);padding:12px;border-radius:10px;width:220px">⏱ Time saved</div>
+            <div style="background:rgba(255,255,255,0.03);padding:12px;border-radius:10px;width:220px">🎯 Accurate scoring</div>
+            <div style="background:rgba(255,255,255,0.03);padding:12px;border-radius:10px;width:220px">🔒 Secure & Private</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="illustration">
+        <img src="homepic.png" alt="grading illustration">
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="about-card">
+      <strong>About:</strong> PaperCheck is an AI-powered grading platform that automates evaluation of handwritten answer sheets so teachers can focus on teaching, not grading.
+      <a href="upload.html" style="display:inline-block;margin-left:12px;color:var(--accent);">Try now</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    © <span id="year">2025</span> PaperCheck — AI-powered evaluation.
+  </div>
+  <script>document.getElementById('year').innerText = new Date().getFullYear();</script>
+</body>
+</html>

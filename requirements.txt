@@ -1,0 +1,44 @@
+# Core Python libraries
+numpy
+pandas
+scipy
+pillow
+matplotlib
+scikit-image
+seaborn
+
+# Computer Vision & OCR
+opencv-python
+mediapipe
+pytesseract
+pdf2image
+easyocr
+
+# Machine Learning / Deep Learning
+torch
+torchvision
+torchaudio
+scikit-learn
+
+# LLMs / NLP
+transformers
+openai
+sentencepiece
+
+# Web Frameworks
+flask
+fastapi
+uvicorn
+
+# Utility
+tqdm
+python-dotenv
+requests
+
+# Report and visualization
+reportlab
+fpdf2
+
+# Optional (you can uncomment if needed)
+# langchain
+# n8n (external workflow tool)

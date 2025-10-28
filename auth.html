@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PaperCheck — Login</title>
+  <link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="container header">
+    <div class="brand">
+      <div class="logo-box">P</div>
+      <h1>PAPERCHECK</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html">HOME</a>
+      <a href="upload.html">UPLOAD</a>
+      <a class="cta" href="auth.html">Login</a>
+    </nav>
+  </div>
+
+  <div class="auth-wrap">
+    <div class="auth-left">
+      <div style="max-width:420px;">
+        <h2 style="color:#fff">Your Answer Sheets, <br/><span class="small-muted">Graded Instantly</span></h2>
+      </div>
+    </div>
+
+    <div class="auth-card">
+      <h2>Login to your account</h2>
+      <input class="input" placeholder="Email" id="authEmail" type="email" value="">
+      <input class="input" placeholder="Password" id="authPass" type="password">
+      <button class="btn btn-primary" id="loginBtn">Login now</button>
+
+      <p style="text-align:center;margin-top:12px;color:rgba(255,255,255,0.7)">Don't Have An Account ? <a href="#" style="color:var(--accent)"><strong>Sign Up</strong></a></p>
+    </div>
+
+  </div>
+
+  <div class="footer">© <span id="y2"></span> PaperCheck</div>
+  <script>document.getElementById('y2').innerText=new Date().getFullYear();</script>
+</body>
+</html>
